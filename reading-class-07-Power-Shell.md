@@ -1,5 +1,5 @@
 ## Should you learn PowerShell?
-
+Yes most definitely
 ***Definition-powershell is a command-line shell that enbels sys admin and power users to manage from CLI and is also a*** 
 ***scripting launguage, built on .NET which can be used for automation and configure management***
 1. PowerShell is an interpreted language for *doing* things, typically in nanaging a techonology environment
